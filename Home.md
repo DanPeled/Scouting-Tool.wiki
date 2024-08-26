@@ -2,5 +2,5 @@
 
 # Gettings Started
 - [Configuring Firebase DB](https://github.com/DanPeled/Scouting-Tool/wiki/Firebase-configuration)
-- [Writing custom questions]()
+- [Writing custom questions](https://github.com/DanPeled/Scouting-Tool/wiki/Questions-API)
 - [Getting matches from The Blue Alliance]()
