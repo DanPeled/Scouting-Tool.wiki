@@ -1,3 +1,4 @@
+# Configuring your database & Firebase project
 In order to link your scouting site to your own database:
 1. Create a new [Firebase](https://firebase.google.com/) project by navigating to the firebase website, and pressing the `Get Started` button and then pressing `Create a project`.
 1. In the `Project overview` page, press the `Web` option in order to configure your project's web connection.
