@@ -1,6 +1,7 @@
 > A base scouting website for FRC teams with averages & overview features
 
 # Gettings Started
+- [Configuring your Github Repo](https://github.com/DanPeled/Scouting-Tool/wiki/Configuring-GitHub#creating-your-github-repository)
 - [Configuring Firebase DB](https://github.com/DanPeled/Scouting-Tool/wiki/Firebase-configuration)
 - [Writing custom questions](https://github.com/DanPeled/Scouting-Tool/wiki/Questions-API)
 - [Getting matches from The Blue Alliance]()
