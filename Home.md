@@ -3,5 +3,5 @@
 # Gettings Started
 - [Configuring your Github Repo](https://github.com/DanPeled/Scouting-Tool/wiki/Configuring-GitHub#creating-your-github-repository)
 - [Configuring Firebase DB](https://github.com/DanPeled/Scouting-Tool/wiki/Firebase-API#configuring-your-database--firebase-project)
-- [Writing custom questions](https://github.com/DanPeled/Scouting-Tool/wiki/Questions-API)
+- [Writing custom questions](https://github.com/DanPeled/Scouting-Tool/wiki/Questions-API#creating-custom-questions)
 - [Getting matches from The Blue Alliance]()
